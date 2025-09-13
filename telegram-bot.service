@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Photo Animation Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/path/to/your/foto
+Environment=PATH=/path/to/your/foto/venv/bin
+ExecStart=/path/to/your/foto/venv/bin/python /path/to/your/foto/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
